@@ -1,0 +1,92 @@
+:root {
+  --xanh-bien-nhat: #7ec8e3;
+  --xanh-bien-dam: #0a5c8a;
+  --xanh-tieu-de: #0b3d5c;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 40px 20px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, var(--xanh-bien-nhat), var(--xanh-bien-dam));
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #222222;
+}
+
+.bai-viet {
+  width: 820px;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 28px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 10px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3);
+}
+
+.bai-viet::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+h1 {
+  margin: 0 0 20px;
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+  color: var(--xanh-tieu-de);
+}
+
+.sapo {
+  margin: 0 0 20px;
+  padding: 14px 18px;
+  background: var(--xanh-tieu-de);
+  color: #FFFFFF;
+  font-style: italic;
+  font-size: 15px;
+  line-height: 1.6;
+  border-radius: 6px;
+}
+
+.than-bai {
+  margin: 0 0 14px;
+  font-size: 15px;
+  line-height: 1.7;
+  text-align: justify;
+}
+
+.than-bai::first-letter {
+  float: left;
+  font-size: 3rem;
+  font-weight: bold;
+  line-height: 0.85;
+  padding: 0.1rem 0.4rem 0 0;
+  color: var(--xanh-tieu-de);
+}
+
+.anh-noi {
+  float: right;
+  width: 260px;
+  border-radius: 4px;
+  margin: 0 0 14px 18px;
+}
+
+@media (max-width: 640px) {
+  body {
+    padding: 16px;
+  }
+
+  .bai-viet {
+    padding: 20px;
+  }
+
+  .anh-noi {
+    float: none;
+    width: 100%;
+    margin: 0 0 14px;
+  }
+}
