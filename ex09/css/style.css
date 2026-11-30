@@ -1,0 +1,134 @@
+:root {
+  --xanh: #1565C0;
+  --xanh-dam: #0d3f7a;
+  --nhat: #e3ebf5;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 40px 20px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #FFFFFF;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #333333;
+}
+
+.the-cv {
+  width: 860px;
+  max-width: 100%;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #FFFFFF;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.cot-trai {
+  padding: 32px 20px;
+  background: linear-gradient(180deg, var(--xanh), var(--xanh-dam));
+  color: #FFFFFF;
+  text-align: center;
+}
+
+.avatar {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  color: var(--xanh);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Arial, sans-serif;
+  font-size: 34px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin: 0 auto 18px;
+}
+
+.cot-trai h1 {
+  margin: 0 0 6px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.chuc-danh {
+  margin: 0 0 24px;
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+.lien-he {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-align: left;
+  font-size: 13px;
+  line-height: 2.1;
+}
+
+.cot-phai {
+  padding: 32px 28px;
+}
+
+.muc {
+  margin: 0 0 22px;
+}
+
+.muc:last-child {
+  margin-bottom: 0;
+}
+
+.cot-phai h3 {
+  margin: 0 0 8px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid var(--nhat);
+  color: var(--xanh);
+  font-size: 16px;
+}
+
+.muc p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.ky-nang {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  padding: 5px 14px;
+  border-radius: 999px;
+  background: var(--nhat);
+  color: var(--xanh);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.lien-ket a {
+  color: var(--xanh);
+  text-decoration: none;
+}
+
+.lien-ket a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 700px) {
+  body {
+    padding: 16px;
+    align-items: flex-start;
+  }
+
+  .the-cv {
+    grid-template-columns: 1fr;
+  }
+}
