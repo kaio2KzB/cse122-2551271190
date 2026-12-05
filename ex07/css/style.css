@@ -25,7 +25,7 @@ body {
 }
 
 header {
-  padding: 15px;
+  padding: 14px;
   background: var(--do-chinh);
   text-align: center;
 }
@@ -38,7 +38,7 @@ header h1 {
 }
 
 .daiphu {
-  padding: 6px;
+  padding: 7px;
   background: var(--hong-nhat);
   color: var(--do-chinh);
   font-size: 14px;
@@ -50,20 +50,23 @@ header h1 {
 .than {
   display: grid;
   grid-template-columns: 1fr 1px 1fr;
-  min-height: 495px;
+  grid-template-rows: auto auto;
+  align-content: space-between;
+  min-height: 510px;
+  padding: 20px 24px 42px 20px;
 }
 
 .khoi-san-pham,
 .khoi-cach-thuc {
   font-size: 13px;
-  line-height: 1.6;
+  line-height: 1.75;
   color: #222222;
 }
 
 .khoi-san-pham {
   grid-column: 3;
   grid-row: 1;
-  padding: 16px 34px 16px 14px;
+  padding-left: 26px;
 }
 
 .vach {
@@ -74,17 +77,14 @@ header h1 {
 
 .khoi-cach-thuc {
   grid-column: 1;
-  grid-row: 1;
-  padding: 24px 22px 12px 24px;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
+  grid-row: 2;
+  align-self: end;
 }
 
 .anh-noi {
   float: right;
-  width: 175px;
-  margin: 0 0 10px 14px;
+  width: 178px;
+  margin: 0 0 8px 14px;
 }
 
 .muc {
@@ -92,6 +92,10 @@ header h1 {
   font-size: 14px;
   font-weight: bold;
   color: var(--do-chinh);
+}
+
+.ds + .muc {
+  margin-top: 14px;
 }
 
 .o-vuong {
@@ -104,8 +108,8 @@ header h1 {
 }
 
 .ds {
-  margin: 0 0 14px;
-  padding-left: 17px;
+  margin: 0 0 10px;
+  padding-left: 18px;
 }
 
 .ds:last-child {
@@ -113,7 +117,7 @@ header h1 {
 }
 
 .ds li {
-  margin-bottom: 3px;
+  margin-bottom: 0;
 }
 
 .than strong {
@@ -127,7 +131,10 @@ header h1 {
 
   .than {
     grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto;
+    align-content: normal;
     min-height: 0;
+    padding: 20px 16px;
   }
 
   .khoi-san-pham,
@@ -141,13 +148,8 @@ header h1 {
     height: 1px;
   }
 
-  .khoi-san-pham,
-  .khoi-cach-thuc {
-    padding: 24px;
-  }
-
-  .khoi-cach-thuc {
-    justify-content: flex-start;
+  .khoi-san-pham {
+    padding-left: 0;
   }
 
   .anh-noi {
