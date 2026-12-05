@@ -104,8 +104,11 @@ select {
 
 .dong-2-cot .nhom:first-child input,
 .dong-2-cot .nhom:first-child select {
-  border-right: 0;
-  border-radius: 6px 0 0 6px;
+  border-radius: 6px;
+}
+
+.dong-2-cot .nhom:last-child {
+  margin-left: -1px;
 }
 
 .dong-2-cot .nhom:last-child input,
@@ -170,5 +173,13 @@ textarea {
 @media (max-width: 560px) {
   .dong-2-cot {
     grid-template-columns: 1fr;
+  }
+
+  .dong-2-cot .nhom:first-child {
+    margin-bottom: 8px;
+  }
+
+  .dong-2-cot .nhom:last-child {
+    margin-left: 0;
   }
 }
