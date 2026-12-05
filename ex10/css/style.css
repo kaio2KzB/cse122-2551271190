@@ -58,7 +58,7 @@ form {
 .dong-2-cot {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 16px;
+  gap: 0;
   margin-bottom: 16px;
 }
 
@@ -68,6 +68,7 @@ form {
 
 .dong-2-cot .nhom {
   margin: 0;
+  min-width: 0;
 }
 
 label {
@@ -86,7 +87,7 @@ textarea {
   width: 100%;
   padding: 8px 12px;
   border: 1px solid var(--vien-o);
-  border-radius: 8px;
+  border-radius: 6px;
   background: #FFFFFF;
   color: var(--chu-thuong);
   font-family: inherit;
@@ -94,7 +95,26 @@ textarea {
   line-height: 1.2;
 }
 
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select {
+  height: 37px;
+}
+
+.dong-2-cot .nhom:first-child input,
+.dong-2-cot .nhom:first-child select {
+  border-radius: 6px 0 0 6px;
+}
+
+.dong-2-cot .nhom:last-child input,
+.dong-2-cot .nhom:last-child select {
+  border-left: 0;
+  border-radius: 0 6px 6px 0;
+}
+
 textarea {
+  height: 86px;
   resize: vertical;
 }
 
@@ -130,7 +150,7 @@ textarea {
 .nut-lai {
   padding: 10px 24px;
   border: none;
-  border-radius: 8px;
+  border-radius: 6px;
   font-family: inherit;
   font-size: 14px;
   font-weight: 600;
