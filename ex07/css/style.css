@@ -1,8 +1,6 @@
 :root {
   --do-chinh: #C8102E;
   --hong-nhat: #FBE3E8;
-  --xam-chu: #333333;
-  --vach: #DDDDDD;
 }
 
 * {
@@ -16,6 +14,7 @@ body {
   justify-content: center;
   background: #F7F7F7;
   font-family: Arial, "Segoe UI", sans-serif;
+  color: #222222;
 }
 
 .khung-km {
@@ -26,20 +25,20 @@ body {
 }
 
 header {
-  padding: 14px;
+  padding: 15px;
   background: var(--do-chinh);
   text-align: center;
 }
 
 header h1 {
   margin: 0;
-  font-size: 21px;
+  font-size: 20px;
   font-weight: bold;
   color: #FFFFFF;
 }
 
 .daiphu {
-  padding: 7px;
+  padding: 6px;
   background: var(--hong-nhat);
   color: var(--do-chinh);
   font-size: 14px;
@@ -51,29 +50,40 @@ header h1 {
 .than {
   display: grid;
   grid-template-columns: 1fr 1px 1fr;
+  min-height: 495px;
 }
 
-.cot-trai,
-.cot-phai {
-  padding: 22px 28px 30px;
+.khoi-san-pham,
+.khoi-cach-thuc {
   font-size: 13px;
-  line-height: 1.55;
-  color: var(--xam-chu);
+  line-height: 1.6;
+  color: #222222;
 }
 
-.cot-trai {
+.khoi-san-pham {
+  grid-column: 3;
+  grid-row: 1;
+  padding: 16px 34px 16px 14px;
+}
+
+.vach {
+  grid-column: 2;
+  grid-row: 1;
+  background: #DDDDDD;
+}
+
+.khoi-cach-thuc {
+  grid-column: 1;
+  grid-row: 1;
+  padding: 24px 22px 12px 24px;
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
 }
 
-.vach {
-  background: var(--vach);
-}
-
 .anh-noi {
   float: right;
-  width: 150px;
+  width: 175px;
   margin: 0 0 10px 14px;
 }
 
@@ -88,14 +98,14 @@ header h1 {
   display: inline-block;
   width: 8px;
   height: 8px;
-  margin-right: 7px;
+  margin-right: 6px;
   border: 1.5px solid var(--do-chinh);
   vertical-align: 1px;
 }
 
 .ds {
-  margin: 0 0 16px;
-  padding-left: 18px;
+  margin: 0 0 14px;
+  padding-left: 17px;
 }
 
 .ds:last-child {
@@ -104,7 +114,10 @@ header h1 {
 
 .ds li {
   margin-bottom: 3px;
-  text-align: justify;
+}
+
+.than strong {
+  color: var(--do-chinh);
 }
 
 @media (max-width: 700px) {
@@ -114,13 +127,26 @@ header h1 {
 
   .than {
     grid-template-columns: 1fr;
+    min-height: 0;
+  }
+
+  .khoi-san-pham,
+  .vach,
+  .khoi-cach-thuc {
+    grid-column: 1;
+    grid-row: auto;
   }
 
   .vach {
     height: 1px;
   }
 
-  .cot-trai {
+  .khoi-san-pham,
+  .khoi-cach-thuc {
+    padding: 24px;
+  }
+
+  .khoi-cach-thuc {
     justify-content: flex-start;
   }
 
