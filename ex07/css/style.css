@@ -1,17 +1,21 @@
 :root {
   --do-chinh: #C8102E;
   --hong-nhat: #FBE3E8;
-  --xam-chu: #444444;
-  --vach: #E0E0E0;
+  --xam-chu: #333333;
+  --vach: #DDDDDD;
+}
+
+* {
+  box-sizing: border-box;
 }
 
 body {
   margin: 0;
   padding: 40px 20px;
-  box-sizing: border-box;
   display: flex;
   justify-content: center;
-  background: #FFFFFF;
+  background: #F7F7F7;
+  font-family: Arial, "Segoe UI", sans-serif;
 }
 
 .khung-km {
@@ -19,7 +23,6 @@ body {
   max-width: 100%;
   background: #FFFFFF;
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
-  font-family: "Times New Roman", Times, serif;
 }
 
 header {
@@ -30,8 +33,7 @@ header {
 
 header h1 {
   margin: 0;
-  font-family: Arial, "Segoe UI", sans-serif;
-  font-size: 20px;
+  font-size: 21px;
   font-weight: bold;
   color: #FFFFFF;
 }
@@ -40,8 +42,7 @@ header h1 {
   padding: 7px;
   background: var(--hong-nhat);
   color: var(--do-chinh);
-  font-family: Arial, "Segoe UI", sans-serif;
-  font-size: 15px;
+  font-size: 14px;
   font-weight: 700;
   letter-spacing: 0.5px;
   text-align: center;
@@ -52,23 +53,18 @@ header h1 {
   grid-template-columns: 1fr 1px 1fr;
 }
 
-.than::after {
-  content: "";
-  display: block;
-  clear: both;
-}
-
 .cot-trai,
 .cot-phai {
-  padding: 18px 24px;
-}
-
-.cot-trai {
+  padding: 22px 28px 30px;
+  font-size: 13px;
+  line-height: 1.55;
   color: var(--xam-chu);
 }
 
-.cot-phai {
-  color: var(--do-chinh);
+.cot-trai {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
 }
 
 .vach {
@@ -77,27 +73,37 @@ header h1 {
 
 .anh-noi {
   float: right;
-  width: 200px;
-  margin: 0 0 12px 14px;
+  width: 150px;
+  margin: 0 0 10px 14px;
 }
 
 .muc {
   margin: 0 0 6px;
-  font-size: 15px;
+  font-size: 14px;
   font-weight: bold;
+  color: var(--do-chinh);
+}
+
+.o-vuong {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 7px;
+  border: 1.5px solid var(--do-chinh);
+  vertical-align: 1px;
 }
 
 .ds {
   margin: 0 0 16px;
   padding-left: 18px;
-  font-size: 14px;
-  line-height: 1.6;
 }
 
-.muc-con {
-  margin: 0 0 6px;
-  font-size: 14px;
-  line-height: 1.6;
+.ds:last-child {
+  margin-bottom: 0;
+}
+
+.ds li {
+  margin-bottom: 3px;
   text-align: justify;
 }
 
@@ -114,7 +120,11 @@ header h1 {
     height: 1px;
   }
 
+  .cot-trai {
+    justify-content: flex-start;
+  }
+
   .anh-noi {
-    width: 160px;
+    width: 120px;
   }
 }
