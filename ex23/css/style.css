@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  padding: 16px;
+  background-color: #f8fafc;
+  color: #0f172a;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Tiêu đề và mô tả căn giữa */
+.dau-trang {
+  padding-top: 14px;
+  margin-bottom: 22px;
+  text-align: center;
+}
+
+.dau-trang h1 {
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.mo-ta {
+  margin-top: 4px;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+/* Lưới ảnh 3 cột */
+.luoi-anh {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+/* Mỗi ô ảnh bo góc, cắt tràn và đổ bóng mềm */
+.o-anh {
+  position: relative;
+  overflow: hidden;
+  height: 180px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.15);
+}
+
+.o-anh img {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.o-anh:hover img {
+  transform: scale(1.12);
+}
+
+/* Lớp phủ gradient ở đáy ảnh kèm tên địa danh */
+.lop-phu {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 38px 16px 10px;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.72) 0%,
+    rgba(0, 0, 0, 0.4) 25%,
+    rgba(0, 0, 0, 0.02) 60%,
+    rgba(0, 0, 0, 0) 100%
+  );
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+@media (max-width: 900px) {
+  .luoi-anh {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .dau-trang h1 {
+    font-size: 22px;
+  }
+
+  .luoi-anh {
+    grid-template-columns: 1fr;
+  }
+}
