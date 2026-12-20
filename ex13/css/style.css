@@ -1,0 +1,86 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  padding-bottom: 24px;
+  background-color: #f1f2f5;
+  font-family: Arial, "Segoe UI", sans-serif;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Khung đồng hồ nền đen */
+.dong-ho {
+  padding: 20px 0;
+  border-radius: 12px;
+  background-color: #000000;
+}
+
+.man-hinh {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.man-hinh img {
+  display: block;
+  width: 48px;
+  height: 100px;
+}
+
+.man-hinh img.hai-cham {
+  width: 24px;
+}
+
+/* Khung lời chào nền trắng */
+.khung-chao {
+  width: 378px;
+  max-width: calc(100% - 54px);
+  margin: 39px auto 0;
+  padding: 14px 10px 24px;
+  border-radius: 12px;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.loi-chao {
+  font-family: "Times New Roman", Times, serif;
+  font-size: clamp(28px, 10.2vw, 44px);
+  font-weight: 700;
+  line-height: 1.15;
+  color: #c62828;
+}
+
+@media (max-width: 420px) {
+  .dong-ho {
+    padding: 14px 0;
+  }
+
+  .man-hinh {
+    gap: 3px;
+  }
+
+  .man-hinh img {
+    width: 36px;
+    height: 74px;
+  }
+
+  .man-hinh img.hai-cham {
+    width: 18px;
+  }
+}
