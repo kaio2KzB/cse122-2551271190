@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bài 24 – Bảng giá khoá học 3 gói Starter, Pro, Team với CSS Grid 3 cột, gói Pro nổi bật bằng viền chàm, nhấc cao và đổ bóng màu.">
+  <title>Bài 24 – Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table)</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="pricing">
+    <header class="pricing-head">
+      <h1>Bảng giá khoá học</h1>
+      <p class="pricing-subtitle">Chọn gói phù hợp — hiệu ứng chuyển động và làm nổi bật gói phổ biến.</p>
+    </header>
+
+    <section class="pricing-grid" aria-label="Các gói dịch vụ">
+      <article class="plan">
+        <span class="plan-badge">CƠ BẢN</span>
+        <h2 class="plan-name">Starter</h2>
+        <p class="plan-price">
+          <span class="plan-amount">0</span>
+          <span class="plan-unit">đ</span>
+        </p>
+        <ul class="plan-features">
+          <li>12 bài HTML/CSS</li>
+          <li>Video hướng dẫn</li>
+          <li>Hỗ trợ qua email</li>
+        </ul>
+        <button type="button" class="plan-button">Bắt đầu</button>
+      </article>
+
+      <article class="plan hot">
+        <span class="plan-badge">PHỔ BIẾN NHẤT</span>
+        <h2 class="plan-name">Pro</h2>
+        <p class="plan-price">
+          <span class="plan-amount">499</span>
+          <span class="plan-unit">k/tháng</span>
+        </p>
+        <ul class="plan-features">
+          <li>30 bài HTML/CSS/JS</li>
+          <li>Bootstrap 6</li>
+          <li>Chấm bài + phản hồi</li>
+          <li>Hỗ trợ 1-1</li>
+        </ul>
+        <button type="button" class="plan-button primary">Đăng ký ngay</button>
+      </article>
+
+      <article class="plan">
+        <span class="plan-badge">NÂNG CAO</span>
+        <h2 class="plan-name">Team</h2>
+        <p class="plan-price">
+          <span class="plan-amount">1.2</span>
+          <span class="plan-unit">tr/tháng</span>
+        </p>
+        <ul class="plan-features">
+          <li>Mọi quyền lợi gói Pro</li>
+          <li>Dự án nhóm</li>
+          <li>Mentor riêng</li>
+        </ul>
+        <button type="button" class="plan-button">Liên hệ</button>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
