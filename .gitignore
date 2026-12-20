@@ -1,0 +1,18 @@
+# Hệ điều hành
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Trình soạn thảo / IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Thư viện phụ thuộc
+node_modules/
+
+# Tệp tạm
+*.tmp
+*.log
+_tmp/
