@@ -4,6 +4,10 @@
   box-sizing: border-box;
 }
 
+html {
+  background-color: #eff2f2;
+}
+
 body {
   background-color: #ffffff;
   color: #222222;
@@ -27,12 +31,13 @@ body {
 /* Đoạn dẫn nhập */
 .dan-nhap {
   margin-bottom: 16px;
-  padding: 16px 24px;
+  padding: 22px 24px 10px;
   border-bottom: 1px solid #e0e6df;
   color: #1b5e20;
   font-size: 17px;
   font-style: italic;
   line-height: 1.75;
+  word-spacing: -1.5px;
 }
 
 /* Lưới 6 kỳ quan */
@@ -40,7 +45,7 @@ body {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 18px;
-  padding: 20px 24px 30px;
+  padding: 20px 24px;
 }
 
 .the {
@@ -52,6 +57,7 @@ body {
 
 .the img {
   display: block;
+  box-sizing: content-box;
   width: 100%;
   height: 150px;
   border-bottom: 3px solid #2e7d32;
@@ -60,20 +66,20 @@ body {
 }
 
 .noi-dung {
-  padding: 12px 14px 18px;
+  padding: 14px;
 }
 
 .the h2 {
-  margin-bottom: 4px;
+  margin-bottom: 2px;
   color: #1b5e20;
-  font-size: 17px;
+  font-size: 16px;
   font-weight: 700;
   line-height: 1.3;
 }
 
 .the p {
   color: #333333;
-  font-size: 14px;
+  font-size: 13.3px;
   line-height: 1.6;
 }
 
