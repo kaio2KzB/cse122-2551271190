@@ -1,0 +1,72 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  padding: 18px;
+  background-color: #ffffff;
+  color: #000000;
+  font-family: "Times New Roman", Times, serif;
+}
+
+/* Bố cục 2 cột: ảnh trái 300px – chữ phải 1fr */
+.bo-cuc {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+/* Cột trái: ảnh đồi cát */
+.cot-anh img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
+}
+
+/* Cột phải: tiêu đề vàng đổ bóng + khung nét đứt */
+.cot-chu h1 {
+  margin-bottom: 14px;
+  color: #C9A227;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.25;
+  text-shadow: 2px 2px 0 rgba(120, 120, 120, 0.55), 4px 4px 5px rgba(0, 0, 0, 0.25);
+}
+
+.khung-noi-dung {
+  padding: 20px 22px 22px;
+  border: 2px dashed #E07B00;
+  border-radius: 8px;
+}
+
+.khung-noi-dung p {
+  margin-bottom: 18px;
+  font-size: 19px;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+.khung-noi-dung p:last-child {
+  margin-bottom: 0;
+}
+
+.tu-khoa {
+  color: #C62828;
+  font-weight: 700;
+}
+
+@media (max-width: 760px) {
+  .bo-cuc {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .cot-anh {
+    max-width: 320px;
+  }
+}
