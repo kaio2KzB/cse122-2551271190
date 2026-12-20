@@ -7,9 +7,10 @@
 body {
   min-height: 100vh;
   padding: 16px 0;
-  background-color: #f2f3f5;
+  background-color: #f2f2f6;
   background-image: url("../images/Nen.gif");
-  background-repeat: repeat;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
   font-family: Arial, "Segoe UI", sans-serif;
   color: #000000;
 }
@@ -19,9 +20,9 @@ body {
   max-width: calc(100% - 16px);
   margin: 0 auto;
   padding: 20px;
-  background-color: rgba(255, 255, 255, 0.94);
-  border-radius: 10px;
-  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.14);
+  background-color: #ffffff;
+  border-radius: 9px;
+  box-shadow: 0 7px 16px -4px rgba(0, 0, 0, 0.16);
   text-align: center;
 }
 
@@ -39,7 +40,7 @@ body {
 
 /* Tờ lịch bloc */
 .to-lich {
-  padding: 6px 10px;
+  padding: 14px 10px 12px;
   border: 1px solid #cccccc;
   border-radius: 8px;
   background-color: #ffffff;
@@ -50,31 +51,36 @@ body {
 .to-lich .nam {
   font-size: 14px;
   font-weight: 700;
+  line-height: 1;
   color: #c62828;
 }
 
 .to-lich .thang {
-  font-size: 18px;
-  color: #1565c0;
+  font-size: 17px;
+  line-height: 1.1;
+  color: #0b65c2;
 }
 
 .to-lich .ngay {
-  font-size: 52px;
+  margin: 2px 0 1px;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 46px;
   font-weight: 700;
+  line-height: 1;
   color: #c62828;
-  line-height: 1.15;
 }
 
 .to-lich .thu {
   font-size: 18px;
-  color: #1565c0;
+  line-height: 1.2;
+  color: #0b65c2;
 }
 
 /* Dòng lời chào */
 .chao {
-  margin: 16px 0;
+  margin: 14px 0 15px;
   font-family: "Times New Roman", Times, serif;
-  font-size: 17px;
+  font-size: 16px;
   font-style: italic;
   font-weight: 700;
   color: #c62828;
@@ -86,8 +92,8 @@ body {
   gap: 10px;
   align-items: center;
   justify-content: center;
-  padding: 10px 0;
-  border: 2px solid #1565c0;
+  padding: 12px 0 14px;
+  border: 2px solid #0b65c2;
   border-radius: 8px;
   background-color: #ffffff;
 }
@@ -96,44 +102,44 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 0 12px;
+  padding: 0 13px;
 }
 
 .o-nhap label {
-  margin-bottom: 2px;
-  font-size: 17px;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  font-size: 13px;
   color: #000000;
 }
 
 .o-nhap input {
   width: 62px;
-  height: 25px;
+  height: 24px;
   padding: 0 2px;
   border: 1px solid #b9b9bb;
   border-radius: 4px;
   background-color: #ffffff;
   font-family: inherit;
-  font-size: 16px;
+  font-size: 12px;
   text-align: center;
   color: #000000;
 }
 
 .o-nhap input:focus-visible,
 #form-lich button:focus-visible {
-  outline: 2px solid #1565c0;
+  outline: 2px solid #0b65c2;
   outline-offset: 2px;
 }
 
 #form-lich button {
   width: 54px;
-  height: 41px;
+  height: 40px;
   padding: 0;
   border: none;
   border-radius: 5px;
   background-color: #536e7c;
   color: #f4f8fa;
   font-family: inherit;
-  font-size: 16px;
+  font-size: 12px;
   line-height: 1.15;
   cursor: pointer;
   transition: background-color 0.2s ease;
@@ -143,7 +149,7 @@ body {
   background-color: #3f5866;
 }
 
-@media (max-width: 460px) {
+@media (max-width: 410px) {
   .khung-bai {
     padding: 14px 10px;
   }
