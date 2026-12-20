@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bài 13 – Đồng hồ số điện tử thời gian thực dùng ảnh số LED 7 thanh kết hợp setInterval và lời chào theo giờ hệ thống.">
+  <title>Bài 13 – Đồng hồ số điện tử thời gian thực</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+    <h1 class="sr-only">Đồng hồ số điện tử thời gian thực</h1>
+
+    <section class="dong-ho" aria-label="Đồng hồ điện tử LED 7 thanh">
+      <div class="man-hinh" role="timer">
+        <img id="img-gio-chuc" src="images/00.gif" alt="" width="48" height="100">
+        <img id="img-gio-don-vi" src="images/00.gif" alt="" width="48" height="100">
+        <img class="hai-cham" src="images/haicham.gif" alt="" width="24" height="100">
+        <img id="img-phut-chuc" src="images/00.gif" alt="" width="48" height="100">
+        <img id="img-phut-don-vi" src="images/00.gif" alt="" width="48" height="100">
+        <img class="hai-cham" src="images/haicham.gif" alt="" width="24" height="100">
+        <img id="img-giay-chuc" src="images/00.gif" alt="" width="48" height="100">
+        <img id="img-giay-don-vi" src="images/00.gif" alt="" width="48" height="100">
+      </div>
+      <p class="sr-only" id="gio-noi" aria-live="polite"></p>
+    </section>
+
+    <section class="khung-chao" aria-label="Lời chào theo buổi">
+      <p class="loi-chao" id="loi-chao">Chào buổi sáng</p>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
