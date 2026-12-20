@@ -52,6 +52,7 @@ body {
   font-size: 14px;
   line-height: 1;
   color: #c62828;
+  -webkit-text-stroke: 0.2px currentColor;
 }
 
 .to-lich .thang {
