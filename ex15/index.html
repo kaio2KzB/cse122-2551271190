@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bài 15 – Ứng dụng máy tính bỏ túi đơn giản: bàn phím lưới 4 cột, nút 0 chiếm 2 cột, tính biểu thức toán học an toàn bằng JavaScript.">
+  <title>Bài 15 – Ứng dụng Máy tính bỏ túi đơn giản</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="may-tinh" aria-label="Máy tính bỏ túi">
+    <h1 class="sr-only">Máy tính bỏ túi đơn giản</h1>
+
+    <div class="man-hinh" aria-live="polite">
+      <div class="phep-tinh" id="phep-tinh"></div>
+      <div class="ket-qua" id="ket-qua">0</div>
+    </div>
+
+    <div class="ban-phim" id="ban-phim">
+      <button type="button" class="nut nut-xoa" data-gia-tri="C" aria-label="Xóa hết">C</button>
+      <button type="button" class="nut nut-phep" data-gia-tri="()" aria-label="Dấu ngoặc đơn">( )</button>
+      <button type="button" class="nut nut-phep" data-gia-tri="%" aria-label="Phần trăm (chia lấy dư)">%</button>
+      <button type="button" class="nut nut-phep" data-gia-tri="÷" aria-label="Chia">÷</button>
+
+      <button type="button" class="nut nut-so" data-gia-tri="7">7</button>
+      <button type="button" class="nut nut-so" data-gia-tri="8">8</button>
+      <button type="button" class="nut nut-so" data-gia-tri="9">9</button>
+      <button type="button" class="nut nut-phep" data-gia-tri="×" aria-label="Nhân">×</button>
+
+      <button type="button" class="nut nut-so" data-gia-tri="4">4</button>
+      <button type="button" class="nut nut-so" data-gia-tri="5">5</button>
+      <button type="button" class="nut nut-so" data-gia-tri="6">6</button>
+      <button type="button" class="nut nut-phep" data-gia-tri="−" aria-label="Trừ">−</button>
+
+      <button type="button" class="nut nut-so" data-gia-tri="1">1</button>
+      <button type="button" class="nut nut-so" data-gia-tri="2">2</button>
+      <button type="button" class="nut nut-so" data-gia-tri="3">3</button>
+      <button type="button" class="nut nut-phep" data-gia-tri="+" aria-label="Cộng">+</button>
+
+      <button type="button" class="nut nut-so nut-khong" data-gia-tri="0">0</button>
+      <button type="button" class="nut nut-so" data-gia-tri="." aria-label="Dấu chấm thập phân">.</button>
+      <button type="button" class="nut nut-bang" data-gia-tri="=" aria-label="Tính kết quả">=</button>
+    </div>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
