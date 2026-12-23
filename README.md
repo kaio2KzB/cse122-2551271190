@@ -2,7 +2,7 @@
 
 Bộ bài tập thực hành môn **CSE122 – Lập trình Web**, được xây dựng tuần tự theo đề thi của môn học.
 Mỗi bài là một trang web hoàn chỉnh (HTML5, CSS3 và JavaScript thuần, không dùng thư viện ngoài),
-được tổ chức thành một thư mục `exNN` riêng và có thể mở trực tiếp trên trình duyệt.
+được tổ chức thành một thư mục riêng (`ex01`–`ex08`, `Ex9`–`Ex24`) và có thể mở trực tiếp trên trình duyệt.
 
 ## Mô tả
 
@@ -23,22 +23,22 @@ Mỗi bài là một trang web hoàn chỉnh (HTML5, CSS3 và JavaScript thuần
 | 06 | `ex06/` | Các món ngon Hà Nội |
 | 07 | `ex07/` | Chương trình khuyến mãi dầu gội Double Rich |
 | 08 | `ex08/` | Ai? Cái gì? Ở đâu? |
-| 09 | `ex09/` | Hồ sơ cá nhân |
-| 10 | `ex10/` | Liên hệ với chúng tôi |
-| 11 | `ex11/` | Thư viện ảnh Việt Nam |
-| 12 | `ex12/` | Ứng dụng In lịch tờ theo Ngày – Tháng – Năm |
-| 13 | `ex13/` | Đồng hồ số điện tử thời gian thực (setInterval) |
-| 14 | `ex14/` | Trang chuyên đề 6 Kỳ quan thiên nhiên Việt Nam |
-| 15 | `ex15/` | Ứng dụng Máy tính bỏ túi đơn giản (Calculator) |
-| 16 | `ex16/` | Ứng dụng Quản lý danh sách việc cần làm (To-do List) |
-| 17 | `ex17/` | Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation) |
-| 18 | `ex18/` | Bài viết “Bông điên điển” & Danh sách ẩm thực 2 cột |
-| 19 | `ex19/` | Trang địa danh “Mũi Né – Huyền bí và quyến rũ” |
-| 20 | `ex20/` | Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter |
-| 21 | `ex21/` | Bố cục cổng thông tin 4 vùng với CSS Grid Areas |
-| 22 | `ex22/` | Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS |
-| 23 | `ex23/` | Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom |
-| 24 | `ex24/` | Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table) |
+| 09 | `Ex9/` | Hồ sơ cá nhân |
+| 10 | `Ex10/` | Liên hệ với chúng tôi |
+| 11 | `Ex11/` | Thư viện ảnh Việt Nam |
+| 12 | `Ex12/` | Ứng dụng In lịch tờ theo Ngày – Tháng – Năm |
+| 13 | `Ex13/` | Đồng hồ số điện tử thời gian thực (setInterval) |
+| 14 | `Ex14/` | Trang chuyên đề 6 Kỳ quan thiên nhiên Việt Nam |
+| 15 | `Ex15/` | Ứng dụng Máy tính bỏ túi đơn giản (Calculator) |
+| 16 | `Ex16/` | Ứng dụng Quản lý danh sách việc cần làm (To-do List) |
+| 17 | `Ex17/` | Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation) |
+| 18 | `Ex18/` | Bài viết “Bông điên điển” & Danh sách ẩm thực 2 cột |
+| 19 | `Ex19/` | Trang địa danh “Mũi Né – Huyền bí và quyến rũ” |
+| 20 | `Ex20/` | Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter |
+| 21 | `Ex21/` | Bố cục cổng thông tin 4 vùng với CSS Grid Areas |
+| 22 | `Ex22/` | Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS |
+| 23 | `Ex23/` | Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom |
+| 24 | `Ex24/` | Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table) |
 
 ## Xem trước
 
@@ -60,7 +60,7 @@ cse122-2551271190/
 │   ├── css/style.css
 │   └── images/
 ├── ...
-└── ex24/
+└── Ex24/
     ├── index.html
     └── css/style.css
 ```
@@ -91,7 +91,7 @@ exNN/
 
 ## Quy ước đặt tên
 
-- Một kho mã nguồn cho cả môn: `cse122-2551271190`; mỗi bài là một thư mục `exNN` (`ex01`, `ex02`, ...).
+- Một kho mã nguồn cho cả môn: `cse122-2551271190`; mỗi bài là một thư mục riêng (`ex01`–`ex08`, `Ex9`–`Ex24`).
 - Mọi thư mục, tệp đặt bằng tiếng Anh, chữ thường, nối bằng dấu gạch ngang, không dấu cách,
   không dùng tiếng Việt (kể cả không dấu).
 - Lịch sử commit chia nhỏ theo từng bước (cấu trúc HTML, CSS, JavaScript, tài nguyên, README) với
