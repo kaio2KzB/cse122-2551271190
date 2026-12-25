@@ -6,17 +6,19 @@
   <meta name="description" content="Bài 15 – Ứng dụng máy tính bỏ túi đơn giản: bàn phím lưới 4 cột, nút 0 chiếm 2 cột, tính biểu thức toán học an toàn bằng JavaScript.">
   <title>Bài 15 – Ứng dụng Máy tính bỏ túi đơn giản</title>
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
 </head>
 <body>
   <main class="may-tinh" aria-label="Máy tính bỏ túi">
     <h1 class="sr-only">Máy tính bỏ túi đơn giản</h1>
 
-    <div class="man-hinh" aria-live="polite">
+    <section class="man-hinh" aria-label="Màn hình máy tính">
       <div class="phep-tinh" id="phep-tinh"></div>
       <div class="ket-qua" id="ket-qua">0</div>
-    </div>
+      <p class="thong-bao sr-only" id="thong-bao" role="status"></p>
+    </section>
 
-    <div class="ban-phim" id="ban-phim">
+    <div class="ban-phim" id="ban-phim" role="group" aria-label="Bàn phím máy tính">
       <button type="button" class="nut nut-xoa" data-gia-tri="C" aria-label="Xóa hết">C</button>
       <button type="button" class="nut nut-phep" data-gia-tri="()" aria-label="Dấu ngoặc đơn">( )</button>
       <button type="button" class="nut nut-phep" data-gia-tri="%" aria-label="Phần trăm (chia lấy dư)">%</button>
@@ -42,7 +44,5 @@
       <button type="button" class="nut nut-bang" data-gia-tri="=" aria-label="Tính kết quả">=</button>
     </div>
   </main>
-
-  <script src="js/script.js"></script>
 </body>
 </html>

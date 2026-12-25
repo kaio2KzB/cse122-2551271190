@@ -1,12 +1,14 @@
 const oPhepTinh = document.getElementById("phep-tinh");
 const oKetQua = document.getElementById("ket-qua");
 const oBanPhim = document.getElementById("ban-phim");
+const oThongBao = document.getElementById("thong-bao");
 
 const TOAN_TU = ["+", "−", "×", "÷", "%"];
 
 let bieuThuc = "";
 let ketQua = "0";
 let daTinh = false;
+let loi = "";
 
 function laChuSo(kyTu) {
   return kyTu >= "0" && kyTu <= "9";
@@ -108,7 +110,7 @@ function tinhGiaTri(chuoi) {
 function dinhDangSo(n) {
   const lam = Math.round(n * 1e10) / 1e10;
   if (Object.is(lam, -0)) return "0";
-  return String(lam);
+  return String(lam).replace("-", "−");
 }
 
 /* ---------- Xử lý nhập liệu ---------- */
@@ -140,7 +142,8 @@ function capNhat() {
   } else {
     try {
       ketQua = dinhDangSo(tinhGiaTri(bieuThuc));
-    } catch (loi) {
+      loi = "";
+    } catch (loiCan) {
       /* Biểu thức đang gõ dở: giữ nguyên kết quả hợp lệ gần nhất */
     }
   }
@@ -149,14 +152,16 @@ function capNhat() {
 
 function themKyTu(kyTu) {
   if (daTinh) {
-    if (TOAN_TU.includes(kyTu) && ketQua !== "Lỗi") {
-      bieuThuc = ketQua + kyTu;
-      daTinh = false;
-    } else if (!TOAN_TU.includes(kyTu)) {
+    if (loi !== "") {
       bieuThuc = "";
       daTinh = false;
-      themKyTu(kyTu);
-      return;
+      loi = "";
+    } else if (TOAN_TU.includes(kyTu)) {
+      bieuThuc = ketQua + kyTu;
+      daTinh = false;
+    } else if (kyTu === "(" || kyTu === ")") {
+      bieuThuc = "";
+      daTinh = false;
     } else {
       bieuThuc = "";
       daTinh = false;
@@ -180,9 +185,14 @@ function themKyTu(kyTu) {
     if (bieuThuc === "") {
       if (kyTu === "−") bieuThuc = "−";
     } else if (TOAN_TU.includes(cuoi)) {
-      if (bieuThuc === "−" && kyTu !== "−") return;
-      if (bieuThuc === "−" && kyTu === "−") return;
-      bieuThuc = bieuThuc.slice(0, -1) + kyTu;
+      if (cuoi === "−" && kyTu === "−") return;
+      if (cuoi === "−") {
+        bieuThuc = bieuThuc.slice(0, -1) + kyTu;
+      } else if (kyTu === "−") {
+        bieuThuc += "−";
+      } else {
+        bieuThuc = bieuThuc.slice(0, -1) + kyTu;
+      }
     } else if (cuoi === "(") {
       if (kyTu === "−") bieuThuc += "−";
     } else {
@@ -208,6 +218,7 @@ function themNgoac() {
   if (daTinh) {
     bieuThuc = "";
     daTinh = false;
+    loi = "";
   }
   const cuoi = bieuThuc.slice(-1);
   const { mo, dong } = demNgoac();
@@ -227,27 +238,38 @@ function tinhKetQua() {
   if (bieuThuc === "") return;
   try {
     ketQua = dinhDangSo(tinhGiaTri(bieuThuc));
-  } catch (loi) {
+    loi = "";
+  } catch (loiCan) {
+    loi = loiCan.message;
     ketQua = "Lỗi";
   }
   daTinh = true;
   capNhat();
+  oThongBao.textContent = loi ? "Lỗi: " + loi : "Kết quả: " + ketQua;
 }
 
 function xoaHet() {
   bieuThuc = "";
   ketQua = "0";
   daTinh = false;
+  loi = "";
+  oThongBao.textContent = "";
   capNhat();
 }
 
 function xoaMotKyTu() {
   if (daTinh) {
-    bieuThuc = "";
     daTinh = false;
+    if (loi !== "") {
+      loi = "";
+      bieuThuc = bieuThuc.slice(0, -1);
+    } else {
+      bieuThuc = "";
+    }
   } else if (bieuThuc.length > 0) {
     bieuThuc = bieuThuc.slice(0, -1);
   }
+  oThongBao.textContent = "";
   capNhat();
 }
 
@@ -267,7 +289,7 @@ function xuLyNut(giaTri) {
 
 /* ---------- Gắn sự kiện chuột và bàn phím ---------- */
 
-oBanPhim.addEventListener("click", function (suKien) {
+oBanPhim.addEventListener("click", (suKien) => {
   const nut = suKien.target.closest("button");
   if (!nut) return;
   xuLyNut(nut.dataset.giaTri);
@@ -286,7 +308,7 @@ const PHIM_TAT = {
   "Delete": "C"
 };
 
-document.addEventListener("keydown", function (suKien) {
+document.addEventListener("keydown", (suKien) => {
   const trenNut = suKien.target instanceof HTMLElement && suKien.target.closest("button");
   if (trenNut && (suKien.key === "Enter" || suKien.key === " ")) return;
 
@@ -309,7 +331,7 @@ document.addEventListener("keydown", function (suKien) {
   const nut = oBanPhim.querySelector('[data-gia-tri="' + giaTri + '"]');
   if (nut) {
     nut.classList.add("dang-bam");
-    setTimeout(function () {
+    setTimeout(() => {
       nut.classList.remove("dang-bam");
     }, 120);
   }
