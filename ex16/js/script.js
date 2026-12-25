@@ -1,7 +1,8 @@
 const formThem = document.getElementById("form-them");
 const oNhap = document.getElementById("o-nhap");
+const loiNhap = document.getElementById("loi-nhap");
 const danhSach = document.getElementById("danh-sach");
-const chanTrang = document.getElementById("chan-trang");
+const soViec = document.getElementById("so-viec");
 
 const CONG_VIEC = [
   { ten: "Đọc chương HTML5 cơ bản", xong: true },
@@ -9,14 +10,16 @@ const CONG_VIEC = [
   { ten: "Quay video OBS nộp bài", xong: false }
 ];
 
-function demChuaXong() {
-  return CONG_VIEC.filter(function (viec) {
-    return !viec.xong;
-  }).length;
-}
+const demChuaXong = () => CONG_VIEC.filter((viec) => !viec.xong).length;
 
-function capNhatChanTrang() {
-  chanTrang.textContent = "Còn " + demChuaXong() + " việc chưa hoàn thành";
+let soViecChua = -1;
+
+function capNhatSoViec() {
+  const hienTai = demChuaXong();
+  if (hienTai !== soViecChua) {
+    soViecChua = hienTai;
+    soViec.textContent = "Còn " + hienTai + " việc chưa hoàn thành";
+  }
 }
 
 function taoMuc(viec, chiSo) {
@@ -41,37 +44,62 @@ function taoMuc(viec, chiSo) {
 
   li.append(nutKiem, ten, nutXoa);
 
-  li.addEventListener("click", function (suKien) {
-    if (suKien.target.closest(".nut-xoa")) {
-      CONG_VIEC.splice(chiSo, 1);
-    } else {
-      viec.xong = !viec.xong;
-    }
-    hienThiDanhSach();
+  nutKiem.addEventListener("click", () => {
+    viec.xong = !viec.xong;
+    nutKiem.setAttribute("aria-pressed", String(viec.xong));
+    li.classList.toggle("done", viec.xong);
+    capNhatSoViec();
+  });
+
+  nutXoa.addEventListener("click", () => {
+    CONG_VIEC.splice(chiSo, 1);
+    hienThiDanhSach({ focusTen: viec.ten });
+    capNhatSoViec();
   });
 
   return li;
 }
 
-function hienThiDanhSach() {
+function hienThiDanhSach(tuyChon = {}) {
   danhSach.textContent = "";
-  CONG_VIEC.forEach(function (viec, chiSo) {
+  CONG_VIEC.forEach((viec, chiSo) => {
     danhSach.appendChild(taoMuc(viec, chiSo));
   });
-  capNhatChanTrang();
+  capNhatSoViec();
+
+  if (tuyChon.focusTen) {
+    const muc = [...danhSach.children].find((li) => li.querySelector(".ten-viec").textContent === tuyChon.focusTen);
+    if (muc) {
+      muc.querySelector(".o-kiem").focus();
+      return;
+    }
+  }
+  oNhap.focus();
 }
 
-formThem.addEventListener("submit", function (suKien) {
+formThem.addEventListener("submit", (suKien) => {
   suKien.preventDefault();
   const tenMoi = oNhap.value.trim();
+
   if (tenMoi === "") {
+    loiNhap.textContent = "Vui lòng nhập tên công việc.";
+    oNhap.setAttribute("aria-invalid", "true");
     oNhap.focus();
     return;
   }
+
+  loiNhap.textContent = "";
+  oNhap.removeAttribute("aria-invalid");
   CONG_VIEC.push({ ten: tenMoi, xong: false });
   oNhap.value = "";
   hienThiDanhSach();
   oNhap.focus();
 });
 
+oNhap.addEventListener("input", () => {
+  loiNhap.textContent = "";
+  oNhap.removeAttribute("aria-invalid");
+});
+
 hienThiDanhSach();
+oNhap.focus();

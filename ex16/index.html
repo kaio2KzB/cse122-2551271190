@@ -6,6 +6,7 @@
   <meta name="description" content="Bài 16 – Ứng dụng quản lý danh sách việc cần làm: thêm việc mới, đánh dấu hoàn thành, xoá công việc và tự động đếm số việc chưa hoàn thành bằng JavaScript.">
   <title>Bài 16 – Ứng dụng Quản lý danh sách việc cần làm (To-do List)</title>
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
 </head>
 <body>
   <main>
@@ -15,18 +16,19 @@
         <p class="mo-ta">Thêm việc mới, đánh dấu hoàn thành hoặc xoá — tất cả bằng JavaScript.</p>
       </header>
 
-      <form class="thanh-nhap" id="form-them" autocomplete="off">
+      <form class="thanh-nhap" id="form-them" autocomplete="off" novalidate>
         <label class="sr-only" for="o-nhap">Tên công việc mới</label>
-        <input type="text" id="o-nhap" name="viec-moi" placeholder="Nhập việc cần làm...">
+        <input type="text" id="o-nhap" name="viec-moi" placeholder="Nhập việc cần làm..." required maxlength="120" aria-describedby="loi-nhap">
         <button type="submit" class="nut-them">Thêm</button>
+        <p class="loi-nhap" id="loi-nhap" role="status"></p>
       </form>
 
       <ul class="danh-sach" id="danh-sach" aria-label="Danh sách công việc"></ul>
 
-      <footer class="chan-trang" id="chan-trang" aria-live="polite"></footer>
+      <footer class="chan-trang">
+        <p id="so-viec" role="status"></p>
+      </footer>
     </article>
   </main>
-
-  <script src="js/script.js"></script>
 </body>
 </html>
