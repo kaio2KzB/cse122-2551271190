@@ -6,12 +6,13 @@
   <meta name="description" content="Bài 22 – Chuyển đổi giao diện Sáng / Tối với biến CSS (Custom Properties) trong :root và body.toi, nút gạt JavaScript và hiệu ứng chuyển màu mượt.">
   <title>Bài 22 – Chuyển đổi giao diện Sáng / Tối với CSS Variables &amp; JS</title>
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
 </head>
 <body class="toi">
   <main class="trang">
     <header class="thanh-dau">
       <h1>Chế độ Tối / Sáng</h1>
-      <button type="button" class="cong-gat" id="cong-gat" role="switch" aria-checked="true" aria-label="Bật chế độ tối"></button>
+      <button type="button" class="cong-gat" id="cong-gat" role="switch" aria-checked="true" aria-label="Chế độ tối"></button>
     </header>
 
     <section class="the" aria-labelledby="tieu-de-bien">
@@ -29,9 +30,7 @@
       <p>Dùng <code>transition</code> để màu nền và chữ chuyển dần, không bị giật.</p>
     </section>
 
-    <footer class="chan-trang" id="chan-trang">Đây là giao diện ở chế độ TỐI (đang bật).</footer>
+  <footer class="chan-trang" id="chan-trang">Đây là giao diện ở chế độ TỐI (đang bật).</footer>
   </main>
-
-  <script src="js/script.js"></script>
 </body>
 </html>

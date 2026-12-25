@@ -120,6 +120,16 @@ body.toi .cong-gat::after {
   opacity: 0.8;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  body,
+  .cong-gat,
+  .cong-gat::after,
+  .the,
+  .the h2 {
+    transition: none;
+  }
+}
+
 @media (max-width: 480px) {
   body {
     padding: 22px 12px 20px;
