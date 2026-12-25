@@ -4,16 +4,36 @@
   box-sizing: border-box;
 }
 
+:root {
+  --nen: #ffffff;
+  --chu: #000000;
+  --tieu-de: #E65100;
+  --tieu-de-phu: #B23C00;
+  --xanh: #2E7D32;
+  --nen-hop: #f4fbf4;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --nen: #14110d;
+    --chu: #f0e9e0;
+    --tieu-de: #ffb74d;
+    --tieu-de-phu: #ffcc80;
+    --xanh: #81c784;
+    --nen-hop: #16251a;
+  }
+}
+
 body {
   padding: 16px;
-  background-color: #ffffff;
-  color: #000000;
+  background-color: var(--nen);
+  color: var(--chu);
   font-family: "Times New Roman", Times, serif;
 }
 
 /* Tiêu đề chính 2 dòng */
 h1 {
-  color: #E65100;
+  color: var(--tieu-de);
   font-size: 30px;
   font-weight: 700;
   line-height: 1.1;
@@ -21,6 +41,7 @@ h1 {
 
 h1 span {
   display: block;
+  color: var(--tieu-de-phu);
   font-size: 0.6em;
   font-weight: 400;
 }
@@ -50,7 +71,7 @@ h1 span {
 .cot-bai p:first-of-type::first-letter {
   float: left;
   padding-right: 5px;
-  color: #E65100;
+  color: var(--tieu-de);
   font-size: 3rem;
   font-weight: 700;
   line-height: 0.82;
@@ -66,14 +87,14 @@ h1 span {
 /* Hộp phụ Hương vị miền Nam */
 .huong-vi {
   padding: 16px 22px 20px;
-  border: 2px solid #2E7D32;
+  border: 2px solid var(--xanh);
   border-radius: 8px;
-  background-color: #f4fbf4;
+  background-color: var(--nen-hop);
 }
 
 .huong-vi h2 {
   margin-bottom: 8px;
-  color: #2E7D32;
+  color: var(--xanh);
   font-size: 20px;
   font-style: italic;
   font-weight: 700;
@@ -94,6 +115,10 @@ h1 span {
 @media (max-width: 640px) {
   .cot-bai {
     grid-template-columns: 1fr;
+  }
+
+  .noi-dung-bai p {
+    text-align: left;
   }
 
   .huong-vi ul {
