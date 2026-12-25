@@ -4,25 +4,50 @@
   box-sizing: border-box;
 }
 
+:root {
+  --nen-ngoai: #eff2f2;
+  --nen-the: #ffffff;
+  --chu: #222222;
+  --chu-mo: #333333;
+  --xanh-dau-trang: #2e7d32;
+  --xanh-tieu-de: #1b5e20;
+  --vang-tieu-de: #ffeb3b;
+  --vien: #e0e6df;
+  --nen-anh: #e8ece9;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --nen-ngoai: #0a120c;
+    --nen-the: #101a13;
+    --chu: #e6efe7;
+    --chu-mo: #cfd9d0;
+    --xanh-dau-trang: #1b5e20;
+    --xanh-tieu-de: #a5d6a7;
+    --vien: #2c3f31;
+    --nen-anh: #1b2b1f;
+  }
+}
+
 html {
-  background-color: #eff2f2;
+  background-color: var(--nen-ngoai);
 }
 
 body {
-  background-color: #ffffff;
-  color: #222222;
+  background-color: var(--nen-the);
+  color: var(--chu);
   font-family: "Segoe UI", Arial, sans-serif;
 }
 
 /* Dải tiêu đề */
 .dau-trang {
   padding: 18px;
-  background-color: #2e7d32;
+  background-color: var(--xanh-dau-trang);
   text-align: center;
 }
 
 .dau-trang h1 {
-  color: #ffeb3b;
+  color: var(--vang-tieu-de);
   font-size: 24px;
   font-weight: 700;
   line-height: 1.2;
@@ -32,8 +57,8 @@ body {
 .dan-nhap {
   margin-bottom: 16px;
   padding: 22px 24px 10px;
-  border-bottom: 1px solid #e0e6df;
-  color: #1b5e20;
+  border-bottom: 1px solid var(--vien);
+  color: var(--xanh-tieu-de);
   font-size: 17px;
   font-style: italic;
   line-height: 1.75;
@@ -44,15 +69,15 @@ body {
 .luoi-ky-quan {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 18px;
+  gap: 20px;
   padding: 20px 24px;
 }
 
 .the {
   overflow: hidden;
-  border: 1px solid #e0e6df;
+  border: 1px solid var(--vien);
   border-radius: 8px;
-  background-color: #ffffff;
+  background-color: var(--nen-the);
 }
 
 .the img {
@@ -60,8 +85,8 @@ body {
   box-sizing: content-box;
   width: 100%;
   height: 150px;
-  border-bottom: 3px solid #2e7d32;
-  background-color: #e8ece9;
+  border-bottom: 3px solid var(--xanh-dau-trang);
+  background-color: var(--nen-anh);
   object-fit: cover;
 }
 
@@ -71,21 +96,21 @@ body {
 
 .the h2 {
   margin-bottom: 2px;
-  color: #1b5e20;
+  color: var(--xanh-tieu-de);
   font-size: 16px;
   font-weight: 700;
   line-height: 1.3;
 }
 
 .the p {
-  color: #333333;
+  color: var(--chu-mo);
   font-size: 13.3px;
   line-height: 1.6;
 }
 
 .thong-bao {
   padding: 16px 24px;
-  color: #1b5e20;
+  color: var(--xanh-tieu-de);
 }
 
 @media (max-width: 900px) {

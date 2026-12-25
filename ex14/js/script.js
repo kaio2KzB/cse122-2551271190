@@ -39,7 +39,7 @@ const KY_QUAN = [
 
 const luoiKyQuan = document.getElementById("luoi-ky-quan");
 
-KY_QUAN.forEach(function (kyQuan) {
+KY_QUAN.forEach((kyQuan) => {
   const the = document.createElement("article");
   the.className = "the";
 
