@@ -4,11 +4,28 @@
   box-sizing: border-box;
 }
 
+:root {
+  --nen-ngoai: #f8fafc;
+  --chu: #0f172a;
+  --chu-phu: #64748b;
+  --chu-trang: #ffffff;
+  --bong: rgba(15, 23, 42, 0.15);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --nen-ngoai: #0f141c;
+    --chu: #e8edf5;
+    --chu-phu: #a3b0c2;
+    --bong: rgba(0, 0, 0, 0.55);
+  }
+}
+
 body {
   min-height: 100vh;
   padding: 16px;
-  background-color: #f8fafc;
-  color: #0f172a;
+  background-color: var(--nen-ngoai);
+  color: var(--chu);
   font-family: "Segoe UI", Arial, sans-serif;
 }
 
@@ -27,7 +44,7 @@ body {
 
 .mo-ta {
   margin-top: 4px;
-  color: #64748b;
+  color: var(--chu-phu);
   font-size: 14px;
   line-height: 1.4;
 }
@@ -45,7 +62,7 @@ body {
   overflow: hidden;
   height: 180px;
   border-radius: 12px;
-  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.15);
+  box-shadow: 0 8px 20px var(--bong);
 }
 
 .o-anh img {
@@ -54,10 +71,6 @@ body {
   height: 180px;
   object-fit: cover;
   transition: transform 0.4s ease;
-}
-
-.o-anh:hover img {
-  transform: scale(1.12);
 }
 
 /* Lớp phủ gradient ở đáy ảnh kèm tên địa danh */
@@ -80,6 +93,12 @@ body {
   line-height: 1.25;
 }
 
+@media (hover: hover) {
+  .o-anh:hover img {
+    transform: scale(1.12);
+  }
+}
+
 @media (max-width: 900px) {
   .luoi-anh {
     grid-template-columns: repeat(2, 1fr);
@@ -93,5 +112,17 @@ body {
 
   .luoi-anh {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .o-anh img {
+    transition: none;
+  }
+
+  @media (hover: hover) {
+    .o-anh:hover img {
+      transform: none;
+    }
   }
 }
