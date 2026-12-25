@@ -6,9 +6,12 @@
   <meta name="description" content="Bài 20 – Phòng thí nghiệm hiệu ứng ảnh với CSS3 Filter, Transform và SVG Filter: 13 hiệu ứng Gray, Xray, Invert, Flip, Glow, Shadow, Blur, Wave, Mask, Alpha.">
   <title>Bài 20 – Phòng thí nghiệm hiệu ứng ảnh với CSS3 &amp; SVG Filter</title>
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
 </head>
 <body>
   <main class="phong-thi-nghiem">
+    <h1 class="sr-only">Phòng thí nghiệm hiệu ứng ảnh</h1>
+
     <section class="khung-anh" aria-label="Khung trưng bày ảnh hiệu ứng">
       <img id="anh-hoa-hong" src="images/hoahong.gif" alt="Hoa hồng đỏ đọng sương trên nền tối" width="220" height="220" data-hieu-ung="gray">
       <p class="chu-anh-kim">Special For You</p>
@@ -39,24 +42,5 @@
       </filter>
     </defs>
   </svg>
-
-  <script>
-    const anhHoaHong = document.getElementById("anh-hoa-hong");
-    const thanhNut = document.getElementById("thanh-nut");
-    const cacNut = thanhNut.querySelectorAll(".nut-hieu-ung");
-
-    thanhNut.addEventListener("click", function (suKien) {
-      const nut = suKien.target.closest(".nut-hieu-ung");
-      if (!nut) return;
-
-      cacNut.forEach(function (n) {
-        n.classList.remove("active");
-        n.setAttribute("aria-pressed", "false");
-      });
-      nut.classList.add("active");
-      nut.setAttribute("aria-pressed", "true");
-      anhHoaHong.dataset.hieuUng = nut.dataset.hieuUng;
-    });
-  </script>
 </body>
 </html>

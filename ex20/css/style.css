@@ -4,12 +4,49 @@
   box-sizing: border-box;
 }
 
+:root {
+  --nen-ngoai: #070c11;
+  --nen-khung: #1c2226;
+  --chu: #e2e4e6;
+  --vien-nut: #3a454d;
+  --nen-nut: #1d272d;
+  --nen-nut-hover: #2b3a43;
+  --xanh-chon: #0d6efd;
+  --vien-focus: #60a5fa;
+}
+
+/* Giao diện vốn tối sẵn; chế độ sáng chỉ nâng nền ngoài cho dịu mắt */
+@media (prefers-color-scheme: light) {
+  :root {
+    --nen-ngoai: #10161c;
+    --nen-khung: #1c2226;
+    --chu: #e2e4e6;
+    --vien-nut: #3a454d;
+    --nen-nut: #1d272d;
+    --nen-nut-hover: #2b3a43;
+    --xanh-chon: #0d6efd;
+    --vien-focus: #60a5fa;
+  }
+}
+
 body {
   min-height: 100vh;
   padding: 26px 16px 28px;
-  background-color: #070c11;
-  color: #e2e4e6;
+  background-color: var(--nen-ngoai);
+  color: var(--chu);
   font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
 }
 
 /* Khung trưng bày ảnh */
@@ -19,7 +56,7 @@ body {
   margin: 0 auto;
   padding: 18px 20px 20px;
   border-radius: 12px;
-  background-color: #1c2226;
+  background-color: var(--nen-khung);
   text-align: center;
 }
 
@@ -112,12 +149,12 @@ body {
 }
 
 .nut-hieu-ung {
-  height: 44px;
+  min-height: 44px;
   padding: 0 18px;
-  border: 1px solid #3a454d;
+  border: 1px solid var(--vien-nut);
   border-radius: 8px;
-  background-color: #1d272d;
-  color: #e2e4e6;
+  background-color: var(--nen-nut);
+  color: var(--chu);
   font-family: inherit;
   font-size: 17px;
   font-weight: 600;
@@ -126,7 +163,7 @@ body {
 }
 
 .nut-hieu-ung:hover {
-  background-color: #2b3a43;
+  background-color: var(--nen-nut-hover);
 }
 
 .nut-hieu-ung:active {
@@ -134,13 +171,13 @@ body {
 }
 
 .nut-hieu-ung:focus-visible {
-  outline: 2px solid #60a5fa;
+  outline: 2px solid var(--vien-focus);
   outline-offset: 2px;
 }
 
 .nut-hieu-ung.active {
-  border-color: #0d6efd;
-  background-color: #0d6efd;
+  border-color: var(--xanh-chon);
+  background-color: var(--xanh-chon);
   color: #ffffff;
 }
 
@@ -158,8 +195,18 @@ body {
   }
 
   .nut-hieu-ung {
-    height: 40px;
     padding: 0 14px;
     font-size: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .khung-anh img,
+  .nut-hieu-ung {
+    transition: none;
+  }
+
+  .nut-hieu-ung:active {
+    transform: none;
   }
 }
