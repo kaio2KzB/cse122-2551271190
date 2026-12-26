@@ -58,7 +58,7 @@ Mỗi bài là một trang web hoàn chỉnh (HTML5, CSS3 và JavaScript thuần
 | 21 | Cổng thông tin 4 vùng bằng `grid-template-areas`, có liên kết “Chuyển đến nội dung chính”, gộp 1 cột trên di động | ![Bài 21 – Cổng thông tin](docs/screenshots/ex21-cong-thong-tin.jpg) |
 | 22 | Chuyển đổi giao diện Sáng/Tối bằng CSS Variables và class `.toi` trên `<body>`, nút gạt có `role="switch"` và `aria-checked` | ![Bài 22 – Sáng/Tối](docs/screenshots/ex22-sang-toi.jpg) |
 | 23 | Thư viện ảnh nghệ thuật: hiệu ứng phóng to khi rê chuột (chỉ bật trên thiết bị có con trỏ), tên địa danh luôn hiển thị | ![Bài 23 – Thư viện ảnh Hover Zoom](docs/screenshots/ex23-hover-zoom.jpg) |
-| 24 | Bảng giá 3 gói với gói Pro nổi bật; các nút mang trạng thái `disabled` kèm ghi chú để không tạo điều khiển giả | ![Bài 24 – Bảng giá](docs/screenshots/ex24-bang-gia.jpg) |
+| 24 | Bảng giá 3 gói (Starter, Pro, Team) bằng CSS Grid 3 cột thuần; gói Pro nổi bật với viền chàm `#4f46e5`, nhấc cao `translateY(-10px)`, nút thẳng hàng ở đáy và co 1 cột ở `<= 768px` | ![Bài 24 – Bảng giá](docs/screenshots/ex24-bang-gia.jpg) |
 
 ## Cấu trúc thư mục
 
